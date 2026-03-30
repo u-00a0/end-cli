@@ -8,7 +8,18 @@
 
 # 源石计划
 
+<!-- markdownlint-disable -->
+
 [![CI](https://github.com/sssxks/end-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/sssxks/end-cli/actions/workflows/ci.yml)
+<br>
+[![LICENSE](https://img.shields.io/badge/License-Apache--2.0-blue)](LICENSE)
+<br>
+![Svelte](https://img.shields.io/badge/Svelte-5-FF3E00?logo=svelte&logoColor=#FF3E00)
+![Rust](https://img.shields.io/badge/Rust-1.93+-000000?logo=rust&logoColor=#000000)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0)
+![Tauri](https://img.shields.io/badge/Tauri-v2-%2324C8D8?logo=tauri)
+
+<!-- markdownlint-restore -->
 
 终末地产线规划
 
